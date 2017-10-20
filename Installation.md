@@ -1,7 +1,7 @@
 This is a quick guide on how to install the latest, greatest changes to luggage_blog
 
 Prerequisites (before install)
-1. Have both luggage_blog and luggage_aliases cloned on your site
+1. Have both [luggage_blog](https://github.com/isubit/luggage_blog) and [luggage_aliases](https://github.com/isubit/luggage_aliases) cloned on your site
 1. Checkout the development branch for both of those repositories on your site
 1. Install the icon and fontawesome modules
 
