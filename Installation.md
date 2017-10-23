@@ -1,4 +1,6 @@
-This is a quick guide on how to install the latest, greatest changes to luggage_blog
+This is a quick guide on how to install the latest, greatest changes to luggage_blog found on the development branch.
+
+Note: this does not apply to installations using luggage_blog's master branch.
 
 Prerequisites (before install)
 1. Have both [luggage_blog](https://github.com/isubit/luggage_blog) and [luggage_aliases](https://github.com/isubit/luggage_aliases) cloned on your site
